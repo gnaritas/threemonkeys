@@ -1,0 +1,12 @@
+{
+  "name": "threemonkeys",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Three Monkeys Ice Cream Parlour \u2014 James Island, Charleston SC (websites desk, t_47d8f0d8)",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

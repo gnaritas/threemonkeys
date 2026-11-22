@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>og-src</title>
+<style>
+  html,body{margin:0;padding:0}
+  .c{width:1200px;height:630px;background:#f8f1e3;position:relative;overflow:hidden;
+    font-family:Georgia,"Times New Roman",serif;color:#38220f}
+  .awning{position:absolute;left:0;right:0;top:0;height:26px;border-bottom:2.5px solid #38220f;
+    background:repeating-linear-gradient(90deg,#b0392f 0 46px,#f8f1e3 46px 92px)}
+  .scallop{position:absolute;left:0;right:0;top:26px;height:13px;
+    background-image:radial-gradient(circle at 23px 0,#b0392f 9.4px,#38220f 9.8px,#38220f 10.8px,transparent 11.2px);
+    background-size:92px 13px;background-repeat:repeat-x}
+  .glow{position:absolute;width:820px;height:820px;border-radius:50%;right:-240px;bottom:-430px;
+    background:radial-gradient(closest-side,rgba(221,154,53,.28),transparent 70%)}
+  .glow2{position:absolute;width:640px;height:640px;border-radius:50%;left:-260px;top:-280px;
+    background:radial-gradient(closest-side,rgba(63,122,95,.20),transparent 70%)}
+  .scoot{position:absolute;right:96px;top:150px;width:225px}
+  .scoot svg{width:225px;display:block;margin:0 auto}
+  .sconote{text-align:center;font:italic 700 20px/1.3 Georgia,serif;color:#5a4431;margin-top:14px}
+  .inner{position:absolute;left:88px;top:128px;right:420px}
+  .eyebrow{font-family:system-ui,-apple-system,sans-serif;font-size:19px;font-weight:800;
+    letter-spacing:.30em;text-transform:uppercase;color:#b0392f;margin:0 0 24px}
+  h1{font-size:108px;line-height:1.0;margin:0 0 26px;letter-spacing:-1.5px;font-weight:700;color:#38220f}
+  h1 em{font-style:italic;color:#b0392f}
+  .sub{font-size:30px;line-height:1.35;color:#5a4431;max-width:660px;margin:0 0 34px}
+  .stripe{height:6px;border-radius:3px;width:420px;margin:0 0 26px;
+    background:repeating-linear-gradient(90deg,#dd9a35 0 34px,transparent 34px 64px)}
+  .facts{font-family:system-ui,-apple-system,sans-serif;font-size:20px;line-height:1.55;
+    letter-spacing:.04em;color:#5a4431;margin:0}
+  .facts b{color:#38220f;font-weight:800}
+</style></head>
+<body>
+<div class="c">
+  <div class="glow"></div><div class="glow2"></div>
+  <div class="awning"></div><div class="scallop"></div>
+  <div class="inner">
+    <p class="eyebrow">James Island &middot; Charleston, SC</p>
+    <h1>Three <em>Monkeys</em></h1>
+    <p class="sub">Ice cream up front.<br>Guinness in the back.</p>
+    <div class="stripe"></div>
+    <p class="facts"><b>Scoops by Wholly Cow</b> &middot; Foresight Coffee &middot; Full bar<br>
+    915 Folly Road, Unit P &middot; Noon&ndash;9:15 Tue&ndash;Sun</p>
+  </div>
+  <div class="scoot">
+    <svg viewBox="0 0 32 40"><path d="M9 21h14l-5 17c-.6 2-2.4 2-3 0z" fill="#e8c685" stroke="#38220f" stroke-width="1.2"/><circle cx="16" cy="17.5" r="6.4" fill="#3f7a5f" stroke="#38220f" stroke-width="1.2"/><circle cx="16" cy="10" r="6" fill="#f2e0c3" stroke="#38220f" stroke-width="1.2"/><circle cx="16" cy="3.6" r="2.4" fill="#b0392f" stroke="#38220f" stroke-width="1"/></svg>
+    <p class="sconote">three scoops,<br>one family</p>
+  </div>
+</div>
+</body></html>

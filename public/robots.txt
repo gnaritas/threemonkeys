@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /open
+
+Sitemap: https://threemonkeys-demo.up.railway.app/sitemap.xml

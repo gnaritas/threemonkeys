@@ -51,8 +51,8 @@ header.site nav a:hover{color:var(--cherrydeep);border-bottom-color:var(--cherry
 .btn.ghost:hover{background:var(--ink);color:var(--cream)}
 .btn.ghost.cream{color:#f6ead4;border-color:rgba(246,234,212,.65)}
 .btn.ghost.cream:hover{background:#f6ead4;color:var(--ink)}
-.btn.cream{background:#f6ead4;color:var(--ink)}
-.btn.cream:hover{background:#fff8ec}
+.btn.cream:not(.ghost){background:#f6ead4;color:var(--ink)}
+.btn.cream:not(.ghost):hover{background:#fff8ec}
 .btn.gold{background:var(--caramel);color:#3a2513}
 .btn.gold:hover{background:#c9852a;color:#fff8ec}
 
